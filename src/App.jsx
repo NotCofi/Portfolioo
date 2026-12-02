@@ -2,8 +2,9 @@ import "./App.css";
 import HeroSection from "./components/Title/HeroSection.jsx";
 import ProjectCard from "./components/project/ProjectCard.jsx";
 import NavBar from "./components/NavBar/NavBar.jsx";
-import HorizontalScrollContainer from "./components/HorizontalScrollContainer/HorizontalScrollContainer.jsx";
+import Projects from "./components/HorizontalScrollContainer/Projects.jsx";
 import CrackedBackground from "./components/CrackedBackground/CrackedBackground.jsx";
+import DescriptionSection from "./components/description/description.jsx"
 
 function App() {
 
@@ -22,10 +23,12 @@ function App() {
 
 
        <HeroSection>
-        <HorizontalScrollContainer>
+        <Projects>
               <ProjectCard />
-          </ HorizontalScrollContainer>
+          </ Projects>
        </HeroSection>
+
+    <DescriptionSection />
 
 
       </main>

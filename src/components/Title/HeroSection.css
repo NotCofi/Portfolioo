@@ -84,14 +84,17 @@
   white-space: nowrap;
 }
 
-.ProfileCardZone p {
-  display: flex;
-  flex-direction: row;
-  align-self: center;
-  align-items: center;
-  transform: translateY(-20px);
+.greenhighlight {
+  color: green;
+  font-weight: 800;
+}
 
-  font-size: clamp(0.9rem, 2cqw, 0.5rem);
+.ProfileCardZone p {
+
+  align-self: center;
+  text-align: left;
+  transform: translateY(-20px);
+  font-size: clamp(0.9rem, 2cqw, 1.2rem);
   font-weight: bold;
   color: #ffffff;
 }
@@ -103,6 +106,10 @@
 .TitleText .horizontal-scroll-container {
   max-width: 100%;
   margin-top: 1rem;
+}
+
+span {
+  display: inline;
 }
 
 

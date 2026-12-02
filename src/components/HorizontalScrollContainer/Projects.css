@@ -1,0 +1,29 @@
+.horizontal-scroll-container {
+    position: relative;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding: 2rem 1rem;
+    gap: 2rem;
+    scroll-behavior: smooth;
+    border-radius: 20px;
+
+
+    background-color: rgb(23 23 23);
+    background-clip: padding-box;
+
+    border: 2px solid transparent;
+
+    z-index: 1;
+
+    height: 350px;
+}
+
+.horizontal-scroll-container > .card {
+    flex: 0 0 280px;
+    width: 280px;
+    max-width: 100%;
+
+}
+

@@ -9,7 +9,7 @@ const HeroSection = ({children}) => {
             <div className="ProfileCardZone">
                 <Logo />
                 <h1><span className="Highlight">N</span>iklas Rauhala</h1>
-                <p>I like to code in my freetime, I a lot of the time make my own programs with the assistance of search engines, and AI. As of right now I am a student, 17.</p>
+                <p>I am learning basic programming on my free time, read GDPR and find curiosity in cybersecurity. Currently studying at <a href="https://redu.fi" target="_blank" rel="noreferrer noopener" style={{color: "inherit", textDecoration: "none"}}><span className="greenhighlight">REDU</span></a></p>
             </div>
 
             <div className="TitleText">

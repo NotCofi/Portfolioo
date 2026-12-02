@@ -75,6 +75,8 @@
   transform: translateY(-3px);
 }
 
+
+/* RESPONSIVE MEDIA QUERIES */
 @media (max-width: 480px) {
   .card {
     max-width: 100%;
@@ -88,5 +90,6 @@
 
   .card-inner button:hover {
     transform: none;
+    border-color: #830183;
   }
 }
