@@ -12,7 +12,7 @@ const HeroSection = ({children}) => {
                 <p>I am learning basic programming on my free time, read GDPR and find curiosity in cybersecurity. Currently studying at <a href="https://redu.fi" target="_blank" rel="noreferrer noopener" style={{color: "inherit", textDecoration: "none"}}><span className="greenhighlight">REDU</span></a></p>
             </div>
 
-            <div className="TitleText">
+            <div className="HeroSection">
                 <h2>Learning to be Front End & Backend Developer</h2>
                    {children}
             </div>
